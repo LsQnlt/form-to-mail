@@ -5,7 +5,7 @@ ruby "~> 4.0"
 gem "mail", "~> 2.8"
 gem "puma", "~> 8.0"
 gem "rackup", "~> 2.1"
-gem "sinatra", "~> 4.1"
+gem "sinatra", "~> 4.2"
 
 group :test do
   gem "minitest", "~> 6.0"
