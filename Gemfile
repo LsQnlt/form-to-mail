@@ -3,7 +3,7 @@ source "https://rubygems.org"
 ruby "~> 4.0"
 
 gem "mail", "~> 2.8"
-gem "puma", "~> 8.0"
+gem "puma", "~> 8.1"
 gem "rackup", "~> 2.1"
 gem "sinatra", "~> 4.1"
 
